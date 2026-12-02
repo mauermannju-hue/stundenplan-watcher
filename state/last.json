@@ -1,86 +1,21 @@
 {
  "plaene": {
-  "20261201": {
-   "datum": "Dienstag, 01. Dezember 2026",
+  "20261202": {
+   "datum": "Mittwoch, 02. Dezember 2026",
    "gefunden": true,
    "stunden": [
     {
-     "fach": "MA",
+     "fach": "DE",
      "geaendert": [],
      "info": "",
-     "lehrer": "WEN",
-     "nr": "636",
-     "raum": "N230",
+     "lehrer": "MEI WIC",
+     "nr": "2613",
+     "raum": "A159",
      "regel": [
-      "MA",
-      "WEN"
+      "DE",
+      "MEI"
      ],
      "st": "2"
-    },
-    {
-     "fach": "MA",
-     "geaendert": [],
-     "info": "",
-     "lehrer": "WEN",
-     "nr": "636",
-     "raum": "N230",
-     "regel": [
-      "MA",
-      "WEN"
-     ],
-     "st": "3"
-    },
-    {
-     "fach": "VBR",
-     "geaendert": [],
-     "info": "",
-     "lehrer": "PKR",
-     "nr": "631",
-     "raum": "A233",
-     "regel": [
-      "VBR",
-      "PKR"
-     ],
-     "st": "4"
-    },
-    {
-     "fach": "VBR",
-     "geaendert": [],
-     "info": "",
-     "lehrer": "PKR",
-     "nr": "631",
-     "raum": "A233",
-     "regel": [
-      "VBR",
-      "PKR"
-     ],
-     "st": "5"
-    },
-    {
-     "fach": "ETH",
-     "geaendert": [],
-     "info": "",
-     "lehrer": "GIE",
-     "nr": "628",
-     "raum": "A003",
-     "regel": [
-      "ETH",
-      "GIE"
-     ],
-     "st": "6"
-    },
-    {
-     "fach": "REL",
-     "geaendert": [],
-     "info": "",
-     "lehrer": "SDR",
-     "nr": "629",
-     "raum": "A141",
-     "regel": [
-      "REL",
-      "SDR"
-     ],
-     "st": "6"
     },
     {
      "fach": "DE",
@@ -93,6 +28,62 @@
       "DE",
       "MEI"
      ],
+     "st": "3"
+    },
+    {
+     "fach": "MA",
+     "geaendert": [
+      "Fach",
+      "Lehrer",
+      "Raum"
+     ],
+     "info": "verlegt von St.8; MA Frau Mischke fällt aus",
+     "lehrer": "WEN",
+     "nr": "636",
+     "raum": "N230",
+     "regel": [
+      "MA",
+      "WEN"
+     ],
+     "st": "4"
+    },
+    {
+     "fach": "EN",
+     "geaendert": [],
+     "info": "",
+     "lehrer": "WAL",
+     "nr": "627",
+     "raum": "N330",
+     "regel": [
+      "EN",
+      "WAL"
+     ],
+     "st": "5"
+    },
+    {
+     "fach": "KU",
+     "geaendert": [],
+     "info": "",
+     "lehrer": "NAT",
+     "nr": "640",
+     "raum": "N-132",
+     "regel": [
+      "KU",
+      "NAT"
+     ],
+     "st": "6"
+    },
+    {
+     "fach": "MA",
+     "geaendert": [],
+     "info": "",
+     "lehrer": "WEN",
+     "nr": "636",
+     "raum": "N230",
+     "regel": [
+      "MA",
+      "WEN"
+     ],
      "st": "7"
     },
     {
@@ -100,36 +91,21 @@
      "geaendert": [
       "Fach"
      ],
-     "info": "VBR Frau Krause verlegt nach Fr (04.12.) St.2",
+     "info": "MA Frau Wendisch verlegt nach St.4",
      "lehrer": "",
-     "nr": "632",
+     "nr": "636",
      "raum": "",
      "regel": [
-      "VBR",
-      "KRAU"
+      "MA",
+      "WEN"
      ],
      "st": "8"
-    },
-    {
-     "fach": "---",
-     "geaendert": [
-      "Fach"
-     ],
-     "info": "VBR Frau Krause verlegt nach Fr (04.12.) St.3",
-     "lehrer": "",
-     "nr": "632",
-     "raum": "",
-     "regel": [
-      "VBR",
-      "KRAU"
-     ],
-     "st": "9"
     }
    ],
-   "zeitstempel": "27.11.2026, 14:28",
+   "zeitstempel": "01.12.2026, 12:19",
    "zusatz": [
-    "FB BSIII",
-    "MFA24: Infoveranstaltung LÄK, Frau Majcrzak, DIT, GRH"
+    "FB BGY:",
+    "GG26: Besuch des Hygienemuseums wird verschoben"
    ]
   }
  }
