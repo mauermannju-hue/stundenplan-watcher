@@ -1,111 +1,91 @@
 {
  "plaene": {
-  "20261202": {
-   "datum": "Mittwoch, 02. Dezember 2026",
+  "20261203": {
+   "datum": "Donnerstag, 03. Dezember 2026",
    "gefunden": true,
    "stunden": [
     {
-     "fach": "DE",
-     "geaendert": [],
-     "info": "",
-     "lehrer": "MEI WIC",
-     "nr": "2613",
-     "raum": "A159",
-     "regel": [
-      "DE",
-      "MEI"
-     ],
-     "st": "2"
-    },
-    {
-     "fach": "DE",
-     "geaendert": [],
-     "info": "",
-     "lehrer": "MEI WIC",
-     "nr": "2613",
-     "raum": "A159",
-     "regel": [
-      "DE",
-      "MEI"
-     ],
-     "st": "3"
-    },
-    {
-     "fach": "MA",
+     "fach": "FA",
      "geaendert": [
       "Fach",
       "Lehrer",
       "Raum"
      ],
-     "info": "verlegt von St.8; MA Frau Mischke fällt aus",
-     "lehrer": "WEN",
-     "nr": "636",
-     "raum": "N230",
+     "info": "statt Fr (04.12.) St.7",
+     "lehrer": "HER",
+     "nr": "630",
+     "raum": "A109",
      "regel": [
-      "MA",
-      "WEN"
+      "FA",
+      "HER"
+     ],
+     "st": "3"
+    },
+    {
+     "fach": "BIO",
+     "geaendert": [
+      "Fach",
+      "Lehrer",
+      "Raum"
+     ],
+     "info": "statt Fr (04.12.) St.2; MA Frau Mischke fällt aus",
+     "lehrer": "SDR",
+     "nr": "625",
+     "raum": "A141",
+     "regel": [
+      "BIO",
+      "SDR"
      ],
      "st": "4"
     },
     {
-     "fach": "EN",
-     "geaendert": [],
-     "info": "",
-     "lehrer": "WAL",
-     "nr": "627",
-     "raum": "N330",
+     "fach": "BIO",
+     "geaendert": [
+      "Fach",
+      "Lehrer",
+      "Raum"
+     ],
+     "info": "statt Fr (04.12.) St.3; MA Frau Mischke fällt aus",
+     "lehrer": "SDR",
+     "nr": "625",
+     "raum": "A141",
      "regel": [
-      "EN",
-      "WAL"
+      "BIO",
+      "SDR"
      ],
      "st": "5"
     },
     {
-     "fach": "KU",
+     "fach": "RK",
      "geaendert": [],
      "info": "",
-     "lehrer": "NAT",
-     "nr": "640",
-     "raum": "N-132",
+     "lehrer": "BOD",
+     "nr": "638",
+     "raum": "A250",
      "regel": [
-      "KU",
-      "NAT"
+      "RK",
+      "BOD"
      ],
      "st": "6"
     },
     {
-     "fach": "MA",
+     "fach": "RK",
      "geaendert": [],
      "info": "",
-     "lehrer": "WEN",
-     "nr": "636",
-     "raum": "N230",
+     "lehrer": "BOD",
+     "nr": "638",
+     "raum": "A250",
      "regel": [
-      "MA",
-      "WEN"
+      "RK",
+      "BOD"
      ],
      "st": "7"
-    },
-    {
-     "fach": "---",
-     "geaendert": [
-      "Fach"
-     ],
-     "info": "MA Frau Wendisch verlegt nach St.4",
-     "lehrer": "",
-     "nr": "636",
-     "raum": "",
-     "regel": [
-      "MA",
-      "WEN"
-     ],
-     "st": "8"
     }
    ],
-   "zeitstempel": "01.12.2026, 12:19",
+   "zeitstempel": "02.12.2026, 13:57",
    "zusatz": [
-    "FB BGY:",
-    "GG26: Besuch des Hygienemuseums wird verschoben"
+    "FB BSI:",
+    "BVJGSK, GR.2: 2. bis 5.Stunde Stadtgang, DAM"
    ]
   }
  }
