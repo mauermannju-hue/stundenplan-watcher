@@ -1,91 +1,107 @@
 {
  "plaene": {
-  "20261203": {
-   "datum": "Donnerstag, 03. Dezember 2026",
+  "20261204": {
+   "datum": "Freitag, 04. Dezember 2026",
    "gefunden": true,
    "stunden": [
     {
-     "fach": "FA",
+     "fach": "VBR",
      "geaendert": [
       "Fach",
       "Lehrer",
       "Raum"
      ],
-     "info": "statt Fr (04.12.) St.7",
-     "lehrer": "HER",
-     "nr": "630",
-     "raum": "A109",
+     "info": "statt Di (01.12.) St.8; BIO Herr Schletter, Dr. gehalten am Do (03.12.) St.4",
+     "lehrer": "KRAU",
+     "nr": "632",
+     "raum": "N223",
      "regel": [
-      "FA",
-      "HER"
+      "VBR",
+      "KRAU"
+     ],
+     "st": "2"
+    },
+    {
+     "fach": "VBR",
+     "geaendert": [
+      "Fach",
+      "Lehrer",
+      "Raum"
+     ],
+     "info": "statt Di (01.12.) St.9; BIO Herr Schletter, Dr. gehalten am Do (03.12.) St.5",
+     "lehrer": "KRAU",
+     "nr": "632",
+     "raum": "N223",
+     "regel": [
+      "VBR",
+      "KRAU"
      ],
      "st": "3"
     },
     {
-     "fach": "BIO",
-     "geaendert": [
-      "Fach",
-      "Lehrer",
-      "Raum"
-     ],
-     "info": "statt Fr (04.12.) St.2; MA Frau Mischke fällt aus",
-     "lehrer": "SDR",
-     "nr": "625",
-     "raum": "A141",
+     "fach": "DE",
+     "geaendert": [],
+     "info": "",
+     "lehrer": "MEI WIC",
+     "nr": "2613",
+     "raum": "A159",
      "regel": [
-      "BIO",
-      "SDR"
+      "DE",
+      "MEI"
      ],
      "st": "4"
     },
     {
-     "fach": "BIO",
-     "geaendert": [
-      "Fach",
-      "Lehrer",
-      "Raum"
-     ],
-     "info": "statt Fr (04.12.) St.3; MA Frau Mischke fällt aus",
-     "lehrer": "SDR",
-     "nr": "625",
-     "raum": "A141",
+     "fach": "EN",
+     "geaendert": [],
+     "info": "",
+     "lehrer": "WAL",
+     "nr": "627",
+     "raum": "N330",
      "regel": [
-      "BIO",
-      "SDR"
+      "EN",
+      "WAL"
      ],
      "st": "5"
     },
     {
-     "fach": "RK",
+     "fach": "VBR",
      "geaendert": [],
      "info": "",
-     "lehrer": "BOD",
-     "nr": "638",
-     "raum": "A250",
+     "lehrer": "KRAU",
+     "nr": "632",
+     "raum": "N223",
      "regel": [
-      "RK",
-      "BOD"
+      "VBR",
+      "KRAU"
      ],
      "st": "6"
     },
     {
-     "fach": "RK",
-     "geaendert": [],
-     "info": "",
-     "lehrer": "BOD",
-     "nr": "638",
-     "raum": "A250",
+     "fach": "---",
+     "geaendert": [
+      "Fach"
+     ],
+     "info": "FA Herr Herzog gehalten am Do (03.12.) St.3",
+     "lehrer": "",
+     "nr": "630",
+     "raum": "",
      "regel": [
-      "RK",
-      "BOD"
+      "FA",
+      "HER"
      ],
      "st": "7"
     }
    ],
-   "zeitstempel": "02.12.2026, 13:57",
+   "zeitstempel": "03.12.2026, 12:19",
    "zusatz": [
-    "FB BSI:",
-    "BVJGSK, GR.2: 2. bis 5.Stunde Stadtgang, DAM"
+    "FB SOZ:",
+    "SPE24: 2. - 4. Stunde Theaterbesuch, ED",
+    "Vorabinfo:",
+    "09.12.: SPE24: Erste-Hilfe-Kurs, 8 Stunden, kein regulärer Unterricht, ED",
+    "",
+    "FB BGy:",
+    "BGy25: Klausuren in ggk bei WEK weden diese Woche geschrieben"
    ]
   }
  }
