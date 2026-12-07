@@ -1,115 +1,5 @@
 {
  "plaene": {
-  "20261204": {
-   "datum": "Freitag, 04. Dezember 2026",
-   "gefunden": true,
-   "stunden": [
-    {
-     "fach": "VBR",
-     "geaendert": [
-      "Fach",
-      "Lehrer",
-      "Raum"
-     ],
-     "info": "statt Di (01.12.) St.8; BIO Herr Schletter, Dr. gehalten am Do (03.12.) St.4",
-     "lehrer": "KRAU",
-     "nr": "632",
-     "raum": "N223",
-     "regel": [
-      "VBR",
-      "KRAU"
-     ],
-     "st": "2"
-    },
-    {
-     "fach": "VBR",
-     "geaendert": [
-      "Fach",
-      "Lehrer",
-      "Raum"
-     ],
-     "info": "statt Di (01.12.) St.9; BIO Herr Schletter, Dr. gehalten am Do (03.12.) St.5",
-     "lehrer": "KRAU",
-     "nr": "632",
-     "raum": "N223",
-     "regel": [
-      "VBR",
-      "KRAU"
-     ],
-     "st": "3"
-    },
-    {
-     "fach": "VBR",
-     "geaendert": [
-      "Fach",
-      "Lehrer",
-      "Raum"
-     ],
-     "info": "verlegt von St.6; DE Herr Meisel fällt aus",
-     "lehrer": "KRAU",
-     "nr": "632",
-     "raum": "N223",
-     "regel": [
-      "VBR",
-      "KRAU"
-     ],
-     "st": "4"
-    },
-    {
-     "fach": "EN",
-     "geaendert": [],
-     "info": "",
-     "lehrer": "WAL",
-     "nr": "627",
-     "raum": "N330",
-     "regel": [
-      "EN",
-      "WAL"
-     ],
-     "st": "5"
-    },
-    {
-     "fach": "---",
-     "geaendert": [
-      "Fach"
-     ],
-     "info": "VBR Frau Krause verlegt nach St.4",
-     "lehrer": "",
-     "nr": "632",
-     "raum": "",
-     "regel": [
-      "VBR",
-      "KRAU"
-     ],
-     "st": "6"
-    },
-    {
-     "fach": "---",
-     "geaendert": [
-      "Fach"
-     ],
-     "info": "FA Herr Herzog gehalten am Do (03.12.) St.3",
-     "lehrer": "",
-     "nr": "630",
-     "raum": "",
-     "regel": [
-      "FA",
-      "HER"
-     ],
-     "st": "7"
-    }
-   ],
-   "zeitstempel": "04.12.2026, 07:17",
-   "zusatz": [
-    "FB SOZ:",
-    "SPE24: 2. - 4. Stunde Theaterbesuch, ED",
-    "Vorabinfo:",
-    "09.12.: SPE24: Erste-Hilfe-Kurs, 8 Stunden, kein regulärer Unterricht, ED",
-    "",
-    "FB BGy:",
-    "BGy25: Klausuren in ggk bei WEK weden diese Woche geschrieben"
-   ]
-  },
   "20261207": {
    "datum": "Montag, 07. Dezember 2026",
    "gefunden": true,
@@ -245,7 +135,7 @@
      "st": "9"
     }
    ],
-   "zeitstempel": "04.12.2026, 10:46",
+   "zeitstempel": "07.12.2026, 08:19",
    "zusatz": [
     "FB SOZ:",
     "SPE24: 2. - 4. Stunde Theaterbesuch, ED",
@@ -253,7 +143,147 @@
     "09.12.: SPE24: Erste-Hilfe-Kurs, 8 Stunden, kein regulärer Unterricht, ED",
     "",
     "FB BGy:",
-    "BGy25: Klausuren in ggk bei WEK weden diese Woche geschrieben"
+    "BGy25: Klausuren in ggk bei WEK weden diese Woche geschrieben",
+    "",
+    "FB Pflege:",
+    "7. bis 09.12. schriftliche Prüfungen Pflegefachfrau/mann im Raum A208"
+   ]
+  },
+  "20261208": {
+   "datum": "Dienstag, 08. Dezember 2026",
+   "gefunden": true,
+   "stunden": [
+    {
+     "fach": "MA",
+     "geaendert": [],
+     "info": "",
+     "lehrer": "WEN",
+     "nr": "636",
+     "raum": "N230",
+     "regel": [
+      "MA",
+      "WEN"
+     ],
+     "st": "2"
+    },
+    {
+     "fach": "MA",
+     "geaendert": [],
+     "info": "",
+     "lehrer": "WEN",
+     "nr": "636",
+     "raum": "N230",
+     "regel": [
+      "MA",
+      "WEN"
+     ],
+     "st": "3"
+    },
+    {
+     "fach": "VBR",
+     "geaendert": [],
+     "info": "",
+     "lehrer": "PKR",
+     "nr": "631",
+     "raum": "A233",
+     "regel": [
+      "VBR",
+      "PKR"
+     ],
+     "st": "4"
+    },
+    {
+     "fach": "VBR",
+     "geaendert": [],
+     "info": "",
+     "lehrer": "PKR",
+     "nr": "631",
+     "raum": "A233",
+     "regel": [
+      "VBR",
+      "PKR"
+     ],
+     "st": "5"
+    },
+    {
+     "fach": "ETH",
+     "geaendert": [],
+     "info": "",
+     "lehrer": "GIE",
+     "nr": "628",
+     "raum": "A003",
+     "regel": [
+      "ETH",
+      "GIE"
+     ],
+     "st": "6"
+    },
+    {
+     "fach": "REL",
+     "geaendert": [],
+     "info": "",
+     "lehrer": "SDR",
+     "nr": "629",
+     "raum": "A141",
+     "regel": [
+      "REL",
+      "SDR"
+     ],
+     "st": "6"
+    },
+    {
+     "fach": "DE",
+     "geaendert": [],
+     "info": "",
+     "lehrer": "MEI WIC",
+     "nr": "2613",
+     "raum": "A159",
+     "regel": [
+      "DE",
+      "MEI"
+     ],
+     "st": "7"
+    },
+    {
+     "fach": "VBR",
+     "geaendert": [],
+     "info": "",
+     "lehrer": "KRAU",
+     "nr": "632",
+     "raum": "N223",
+     "regel": [
+      "VBR",
+      "KRAU"
+     ],
+     "st": "8"
+    },
+    {
+     "fach": "---",
+     "geaendert": [
+      "Fach"
+     ],
+     "info": "VBR Frau Krause verlegt nach Do (10.12.) St.8",
+     "lehrer": "",
+     "nr": "632",
+     "raum": "",
+     "regel": [
+      "VBR",
+      "KRAU"
+     ],
+     "st": "9"
+    }
+   ],
+   "zeitstempel": "07.12.2026, 13:05",
+   "zusatz": [
+    "FB SOZ:",
+    "Vorabinfo:",
+    "09.12.: SPE24: Erste-Hilfe-Kurs, 8 Stunden, kein regulärer Unterricht, ED",
+    "",
+    "FB BGy:",
+    "BGy25: Klausuren in ggk bei WEK weden diese Woche geschrieben",
+    "",
+    "FB Pflege:",
+    "7. bis 09.12. schriftliche Prüfungen Pflegefachfrau/mann im Raum A208"
    ]
   }
  }
