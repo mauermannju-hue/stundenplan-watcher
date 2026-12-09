@@ -100,7 +100,7 @@
      "st": "8"
     }
    ],
-   "zeitstempel": "08.12.2026, 15:50",
+   "zeitstempel": "09.12.2026, 07:41",
    "zusatz": [
     "FB SOZ:",
     "SPE24: Erste-Hilfe-Kurs, 8 Stunden, kein regulärer Unterricht, ED",
@@ -110,6 +110,95 @@
     "",
     "FB BGy:",
     "Klausuren im BGY25 ggk, WEK werden auf Januar verschoben"
+   ]
+  },
+  "20261210": {
+   "datum": "Donnerstag, 10. Dezember 2026",
+   "gefunden": true,
+   "stunden": [
+    {
+     "fach": "S",
+     "geaendert": [],
+     "info": "",
+     "lehrer": "HOL",
+     "nr": "2615",
+     "raum": "AHL",
+     "regel": [
+      "S",
+      "HOL"
+     ],
+     "st": "2"
+    },
+    {
+     "fach": "S",
+     "geaendert": [],
+     "info": "",
+     "lehrer": "HOL",
+     "nr": "2615",
+     "raum": "AHL",
+     "regel": [
+      "S",
+      "HOL"
+     ],
+     "st": "3"
+    },
+    {
+     "fach": "MA",
+     "geaendert": [],
+     "info": "",
+     "lehrer": "MIS",
+     "nr": "637",
+     "raum": "N325",
+     "regel": [
+      "MA",
+      "MIS"
+     ],
+     "st": "4"
+    },
+    {
+     "fach": "MA",
+     "geaendert": [],
+     "info": "",
+     "lehrer": "MIS",
+     "nr": "637",
+     "raum": "N325",
+     "regel": [
+      "MA",
+      "MIS"
+     ],
+     "st": "5"
+    },
+    {
+     "fach": "RK",
+     "geaendert": [],
+     "info": "",
+     "lehrer": "BOD",
+     "nr": "638",
+     "raum": "A250",
+     "regel": [
+      "RK",
+      "BOD"
+     ],
+     "st": "6"
+    },
+    {
+     "fach": "RK",
+     "geaendert": [],
+     "info": "",
+     "lehrer": "BOD",
+     "nr": "638",
+     "raum": "A250",
+     "regel": [
+      "RK",
+      "BOD"
+     ],
+     "st": "7"
+    }
+   ],
+   "zeitstempel": "09.12.2026, 14:16",
+   "zusatz": [
+    "FB SOZ:",
+    "SPE25: Medienprojekt, BRX"
    ]
   }
  }
