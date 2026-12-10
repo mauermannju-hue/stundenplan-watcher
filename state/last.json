@@ -1,117 +1,5 @@
 {
  "plaene": {
-  "20261209": {
-   "datum": "Mittwoch, 09. Dezember 2026",
-   "gefunden": true,
-   "stunden": [
-    {
-     "fach": "DE",
-     "geaendert": [],
-     "info": "",
-     "lehrer": "MEI",
-     "nr": "2613",
-     "raum": "A159",
-     "regel": [
-      "DE",
-      "MEI"
-     ],
-     "st": "2"
-    },
-    {
-     "fach": "DE",
-     "geaendert": [],
-     "info": "",
-     "lehrer": "MEI",
-     "nr": "2613",
-     "raum": "A159",
-     "regel": [
-      "DE",
-      "MEI"
-     ],
-     "st": "3"
-    },
-    {
-     "fach": "VBR",
-     "geaendert": [
-      "Fach",
-      "Lehrer",
-      "Raum"
-     ],
-     "info": "statt Di (08.12.) St.9; MA Frau Mischke fällt aus",
-     "lehrer": "KRAU",
-     "nr": "632",
-     "raum": "N223",
-     "regel": [
-      "VBR",
-      "KRAU"
-     ],
-     "st": "4"
-    },
-    {
-     "fach": "EN",
-     "geaendert": [],
-     "info": "",
-     "lehrer": "WAL",
-     "nr": "627",
-     "raum": "N330",
-     "regel": [
-      "EN",
-      "WAL"
-     ],
-     "st": "5"
-    },
-    {
-     "fach": "KU",
-     "geaendert": [],
-     "info": "",
-     "lehrer": "NAT",
-     "nr": "640",
-     "raum": "N-132",
-     "regel": [
-      "KU",
-      "NAT"
-     ],
-     "st": "6"
-    },
-    {
-     "fach": "MA",
-     "geaendert": [],
-     "info": "",
-     "lehrer": "WEN",
-     "nr": "636",
-     "raum": "N230",
-     "regel": [
-      "MA",
-      "WEN"
-     ],
-     "st": "7"
-    },
-    {
-     "fach": "MA",
-     "geaendert": [],
-     "info": "",
-     "lehrer": "WEN",
-     "nr": "636",
-     "raum": "N230",
-     "regel": [
-      "MA",
-      "WEN"
-     ],
-     "st": "8"
-    }
-   ],
-   "zeitstempel": "09.12.2026, 07:41",
-   "zusatz": [
-    "FB SOZ:",
-    "SPE24: Erste-Hilfe-Kurs, 8 Stunden, kein regulärer Unterricht, ED",
-    "",
-    "FB Pflege:",
-    "7. bis 09.12. schriftliche Prüfungen Pflegefachfrau/mann im Raum A208",
-    "",
-    "FB BGy:",
-    "Klausuren im BGY25 ggk, WEK werden auf Januar verschoben"
-   ]
-  },
   "20261210": {
    "datum": "Donnerstag, 10. Dezember 2026",
    "gefunden": true,
@@ -195,10 +83,110 @@
      "st": "7"
     }
    ],
-   "zeitstempel": "09.12.2026, 14:16",
+   "zeitstempel": "10.12.2026, 11:26",
    "zusatz": [
     "FB SOZ:",
     "SPE25: Medienprojekt, BRX"
+   ]
+  },
+  "20261211": {
+   "datum": "Freitag, 11. Dezember 2026",
+   "gefunden": true,
+   "stunden": [
+    {
+     "fach": "BIO",
+     "geaendert": [],
+     "info": "",
+     "lehrer": "SDR",
+     "nr": "625",
+     "raum": "A141",
+     "regel": [
+      "BIO",
+      "SDR"
+     ],
+     "st": "2"
+    },
+    {
+     "fach": "BIO",
+     "geaendert": [],
+     "info": "",
+     "lehrer": "SDR",
+     "nr": "625",
+     "raum": "A141",
+     "regel": [
+      "BIO",
+      "SDR"
+     ],
+     "st": "3"
+    },
+    {
+     "fach": "DE",
+     "geaendert": [],
+     "info": "",
+     "lehrer": "MEI",
+     "nr": "2613",
+     "raum": "A159",
+     "regel": [
+      "DE",
+      "MEI"
+     ],
+     "st": "4"
+    },
+    {
+     "fach": "EN",
+     "geaendert": [],
+     "info": "",
+     "lehrer": "WAL",
+     "nr": "627",
+     "raum": "N330",
+     "regel": [
+      "EN",
+      "WAL"
+     ],
+     "st": "5"
+    },
+    {
+     "fach": "VBR",
+     "geaendert": [],
+     "info": "",
+     "lehrer": "KRAU",
+     "nr": "632",
+     "raum": "N223",
+     "regel": [
+      "VBR",
+      "KRAU"
+     ],
+     "st": "6"
+    },
+    {
+     "fach": "---",
+     "geaendert": [
+      "Fach",
+      "Lehrer",
+      "Raum"
+     ],
+     "info": "FA Herr Herzog fällt aus",
+     "lehrer": "",
+     "nr": "630",
+     "raum": "",
+     "regel": [
+      "FA",
+      "HER"
+     ],
+     "st": "7"
+    }
+   ],
+   "zeitstempel": "10.12.2026, 14:57",
+   "zusatz": [
+    "FB BSI:",
+    "VK26: Stadtgang: 10:50 Uhr bis 14:40 Uhr, DAM",
+    "",
+    "FB SOZ:",
+    "SPE25: Medienprojekt, BRX",
+    "",
+    "FB Pflege:",
+    "Vorabinfo:",
+    "14.12., PFF: mündliche Prüfung, A207/A208, MSG, GHR, 10:30 Uhr bis 14:00 Uhr"
    ]
   }
  }
