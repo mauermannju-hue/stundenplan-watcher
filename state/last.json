@@ -1,105 +1,5 @@
 {
  "plaene": {
-  "20261211": {
-   "datum": "Freitag, 11. Dezember 2026",
-   "gefunden": true,
-   "stunden": [
-    {
-     "fach": "BIO",
-     "geaendert": [],
-     "info": "",
-     "lehrer": "SDR",
-     "nr": "625",
-     "raum": "A141",
-     "regel": [
-      "BIO",
-      "SDR"
-     ],
-     "st": "2"
-    },
-    {
-     "fach": "BIO",
-     "geaendert": [],
-     "info": "",
-     "lehrer": "SDR",
-     "nr": "625",
-     "raum": "A141",
-     "regel": [
-      "BIO",
-      "SDR"
-     ],
-     "st": "3"
-    },
-    {
-     "fach": "DE",
-     "geaendert": [],
-     "info": "",
-     "lehrer": "MEI",
-     "nr": "2613",
-     "raum": "A159",
-     "regel": [
-      "DE",
-      "MEI"
-     ],
-     "st": "4"
-    },
-    {
-     "fach": "EN",
-     "geaendert": [],
-     "info": "",
-     "lehrer": "WAL",
-     "nr": "627",
-     "raum": "N330",
-     "regel": [
-      "EN",
-      "WAL"
-     ],
-     "st": "5"
-    },
-    {
-     "fach": "VBR",
-     "geaendert": [],
-     "info": "",
-     "lehrer": "KRAU",
-     "nr": "632",
-     "raum": "N223",
-     "regel": [
-      "VBR",
-      "KRAU"
-     ],
-     "st": "6"
-    },
-    {
-     "fach": "---",
-     "geaendert": [
-      "Fach",
-      "Lehrer",
-      "Raum"
-     ],
-     "info": "FA Herr Herzog fällt aus",
-     "lehrer": "",
-     "nr": "630",
-     "raum": "",
-     "regel": [
-      "FA",
-      "HER"
-     ],
-     "st": "7"
-    }
-   ],
-   "zeitstempel": "10.12.2026, 14:57",
-   "zusatz": [
-    "FB BSI:",
-    "VK26: Stadtgang: 10:50 Uhr bis 14:40 Uhr, DAM",
-    "",
-    "FB SOZ:",
-    "SPE25: Medienprojekt, BRX",
-    "",
-    "FB Pflege:",
-    "Vorabinfo:",
-    "14.12., PFF: mündliche Prüfung, A207/A208, MSG, GHR, 10:30 Uhr bis 14:00 Uhr"
-   ]
-  },
   "20261214": {
    "datum": "Montag, 14. Dezember 2026",
    "gefunden": true,
@@ -243,10 +143,159 @@
      "st": "9"
     }
    ],
-   "zeitstempel": "11.12.2026, 11:33",
+   "zeitstempel": "14.12.2026, 07:24",
    "zusatz": [
     "FB SOZ:",
-    "SOZ25: Medienprojekt, EB"
+    "SOZ25: Medienprojekt, EB",
+    "",
+    "FB Pflege:",
+    "mündliche Prüfung PFF: A208, A207, MSG, GRH"
+   ]
+  },
+  "20261215": {
+   "datum": "Dienstag, 15. Dezember 2026",
+   "gefunden": true,
+   "stunden": [
+    {
+     "fach": "MA",
+     "geaendert": [],
+     "info": "",
+     "lehrer": "WEN",
+     "nr": "636",
+     "raum": "N230",
+     "regel": [
+      "MA",
+      "WEN"
+     ],
+     "st": "2"
+    },
+    {
+     "fach": "MA",
+     "geaendert": [],
+     "info": "",
+     "lehrer": "WEN",
+     "nr": "636",
+     "raum": "N230",
+     "regel": [
+      "MA",
+      "WEN"
+     ],
+     "st": "3"
+    },
+    {
+     "fach": "GGK",
+     "geaendert": [
+      "Fach",
+      "Lehrer",
+      "Raum"
+     ],
+     "info": "statt Mo (14.12.) St.5; VBR Frau Pfeiffer-Krause gehalten am Mo (14.12.) St.5",
+     "lehrer": "SDR",
+     "nr": "633",
+     "raum": "A141",
+     "regel": [
+      "GGK",
+      "SDR"
+     ],
+     "st": "4"
+    },
+    {
+     "fach": "GGK",
+     "geaendert": [
+      "Fach",
+      "Lehrer",
+      "Raum"
+     ],
+     "info": "statt Mo (14.12.) St.4; VBR Frau Pfeiffer-Krause verlegt nach Mi (16.12.) St.3",
+     "lehrer": "SDR",
+     "nr": "633",
+     "raum": "A141",
+     "regel": [
+      "GGK",
+      "SDR"
+     ],
+     "st": "5"
+    },
+    {
+     "fach": "REL",
+     "geaendert": [],
+     "info": "",
+     "lehrer": "SDR",
+     "nr": "629",
+     "raum": "A141",
+     "regel": [
+      "REL",
+      "SDR"
+     ],
+     "st": "6"
+    },
+    {
+     "fach": "---",
+     "geaendert": [
+      "Fach",
+      "Lehrer",
+      "Raum"
+     ],
+     "info": "ETH Frau Gierok fällt aus",
+     "lehrer": "",
+     "nr": "628",
+     "raum": "",
+     "regel": [
+      "ETH",
+      "GIE"
+     ],
+     "st": "6"
+    },
+    {
+     "fach": "DE",
+     "geaendert": [],
+     "info": "",
+     "lehrer": "MEI",
+     "nr": "2613",
+     "raum": "A159",
+     "regel": [
+      "DE",
+      "MEI"
+     ],
+     "st": "7"
+    },
+    {
+     "fach": "VBR",
+     "geaendert": [],
+     "info": "",
+     "lehrer": "KRAU",
+     "nr": "632",
+     "raum": "N223",
+     "regel": [
+      "VBR",
+      "KRAU"
+     ],
+     "st": "8"
+    },
+    {
+     "fach": "VBR",
+     "geaendert": [],
+     "info": "",
+     "lehrer": "KRAU",
+     "nr": "632",
+     "raum": "N223",
+     "regel": [
+      "VBR",
+      "KRAU"
+     ],
+     "st": "9"
+    }
+   ],
+   "zeitstempel": "14.12.2026, 14:09",
+   "zusatz": [
+    "FB SOZ:",
+    "SOZ25: Medienworkshop, EB",
+    "",
+    "FB FOS:",
+    "FOS26L: Exkursion, MÖH",
+    "",
+    "FB BSI:",
+    "VK26, BSPE26: 4./5. Stunde Infoveranstaltung JMD, FER, DAM, entfällt"
    ]
   }
  }
