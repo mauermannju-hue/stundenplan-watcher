@@ -1,26 +1,34 @@
 {
  "plaene": {
-  "20261214": {
-   "datum": "Montag, 14. Dezember 2026",
+  "20261216": {
+   "datum": "Mittwoch, 16. Dezember 2026",
    "gefunden": true,
    "stunden": [
     {
-     "fach": "VBR",
-     "geaendert": [],
-     "info": "Klassenarbeit",
-     "lehrer": "PKR",
-     "nr": "631",
-     "raum": "A233",
+     "fach": "MA",
+     "geaendert": [
+      "Fach",
+      "Lehrer",
+      "Raum"
+     ],
+     "info": "verlegt von St.8; DE Herr Meisel gehalten am Mo (14.12.) St.4",
+     "lehrer": "WEN",
+     "nr": "636",
+     "raum": "N230",
      "regel": [
-      "VBR",
-      "PKR"
+      "MA",
+      "WEN"
      ],
      "st": "2"
     },
     {
      "fach": "VBR",
-     "geaendert": [],
-     "info": "Klassenarbeit",
+     "geaendert": [
+      "Fach",
+      "Lehrer",
+      "Raum"
+     ],
+     "info": "statt Di (15.12.) St.5; DE Herr Meisel verlegt nach Do (17.12.) St.2",
      "lehrer": "PKR",
      "nr": "631",
      "raum": "A233",
@@ -31,272 +39,79 @@
      "st": "3"
     },
     {
-     "fach": "DE",
-     "geaendert": [
-      "Fach",
-      "Lehrer",
-      "Raum"
-     ],
-     "info": "statt Mi (16.12.) St.2; GGK Herr Schletter, Dr. verlegt nach Di (15.12.) St.5",
-     "lehrer": "MEI",
-     "nr": "2613",
-     "raum": "A159",
+     "fach": "MA",
+     "geaendert": [],
+     "info": "",
+     "lehrer": "MIS",
+     "nr": "637",
+     "raum": "N325",
      "regel": [
-      "DE",
-      "MEI"
+      "MA",
+      "MIS"
      ],
      "st": "4"
     },
     {
-     "fach": "VBR",
+     "fach": "MA",
      "geaendert": [
       "Fach",
       "Lehrer",
       "Raum"
      ],
-     "info": "statt Di (15.12.) St.4; GGK Herr Schletter, Dr. verlegt nach Di (15.12.) St.4",
-     "lehrer": "PKR",
-     "nr": "631",
-     "raum": "A233",
+     "info": "statt Do (17.12.) St.4; EN Frau Walther verlegt nach Do (17.12.) St.4",
+     "lehrer": "MIS",
+     "nr": "637",
+     "raum": "N325",
      "regel": [
-      "VBR",
-      "PKR"
+      "MA",
+      "MIS"
      ],
      "st": "5"
     },
     {
-     "fach": "EN",
+     "fach": "KU",
      "geaendert": [],
      "info": "",
-     "lehrer": "WAL",
-     "nr": "627",
-     "raum": "N330",
+     "lehrer": "NAT",
+     "nr": "640",
+     "raum": "N-132",
      "regel": [
-      "EN",
-      "WAL"
+      "KU",
+      "NAT"
      ],
      "st": "6"
     },
     {
-     "fach": "EN",
+     "fach": "MA",
      "geaendert": [],
      "info": "",
-     "lehrer": "WAL",
-     "nr": "627",
-     "raum": "N330",
+     "lehrer": "WEN",
+     "nr": "636",
+     "raum": "N230",
      "regel": [
-      "EN",
-      "WAL"
+      "MA",
+      "WEN"
      ],
      "st": "7"
-    },
-    {
-     "fach": "GR.1",
-     "geaendert": [],
-     "info": "",
-     "lehrer": "HOL",
-     "nr": "634",
-     "raum": "A242",
-     "regel": [
-      "INF",
-      "HOL"
-     ],
-     "st": "8"
-    },
-    {
-     "fach": "GR.2",
-     "geaendert": [],
-     "info": "",
-     "lehrer": "HER",
-     "nr": "635",
-     "raum": "A109",
-     "regel": [
-      "INF",
-      "HER"
-     ],
-     "st": "8"
-    },
-    {
-     "fach": "GR.1",
-     "geaendert": [],
-     "info": "",
-     "lehrer": "HOL",
-     "nr": "634",
-     "raum": "A242",
-     "regel": [
-      "INF",
-      "HOL"
-     ],
-     "st": "9"
-    },
-    {
-     "fach": "GR.2",
-     "geaendert": [],
-     "info": "",
-     "lehrer": "HER",
-     "nr": "635",
-     "raum": "A109",
-     "regel": [
-      "INF",
-      "HER"
-     ],
-     "st": "9"
-    }
-   ],
-   "zeitstempel": "14.12.2026, 07:24",
-   "zusatz": [
-    "FB SOZ:",
-    "SOZ25: Medienprojekt, EB",
-    "",
-    "FB Pflege:",
-    "mündliche Prüfung PFF: A208, A207, MSG, GRH"
-   ]
-  },
-  "20261215": {
-   "datum": "Dienstag, 15. Dezember 2026",
-   "gefunden": true,
-   "stunden": [
-    {
-     "fach": "MA",
-     "geaendert": [],
-     "info": "",
-     "lehrer": "WEN",
-     "nr": "636",
-     "raum": "N230",
-     "regel": [
-      "MA",
-      "WEN"
-     ],
-     "st": "2"
-    },
-    {
-     "fach": "MA",
-     "geaendert": [],
-     "info": "",
-     "lehrer": "WEN",
-     "nr": "636",
-     "raum": "N230",
-     "regel": [
-      "MA",
-      "WEN"
-     ],
-     "st": "3"
-    },
-    {
-     "fach": "GGK",
-     "geaendert": [
-      "Fach",
-      "Lehrer",
-      "Raum"
-     ],
-     "info": "statt Mo (14.12.) St.5; VBR Frau Pfeiffer-Krause gehalten am Mo (14.12.) St.5",
-     "lehrer": "SDR",
-     "nr": "633",
-     "raum": "A141",
-     "regel": [
-      "GGK",
-      "SDR"
-     ],
-     "st": "4"
-    },
-    {
-     "fach": "GGK",
-     "geaendert": [
-      "Fach",
-      "Lehrer",
-      "Raum"
-     ],
-     "info": "statt Mo (14.12.) St.4; VBR Frau Pfeiffer-Krause verlegt nach Mi (16.12.) St.3",
-     "lehrer": "SDR",
-     "nr": "633",
-     "raum": "A141",
-     "regel": [
-      "GGK",
-      "SDR"
-     ],
-     "st": "5"
-    },
-    {
-     "fach": "REL",
-     "geaendert": [],
-     "info": "",
-     "lehrer": "SDR",
-     "nr": "629",
-     "raum": "A141",
-     "regel": [
-      "REL",
-      "SDR"
-     ],
-     "st": "6"
     },
     {
      "fach": "---",
      "geaendert": [
-      "Fach",
-      "Lehrer",
-      "Raum"
+      "Fach"
      ],
-     "info": "ETH Frau Gierok fällt aus",
+     "info": "MA Frau Wendisch verlegt nach St.2",
      "lehrer": "",
-     "nr": "628",
+     "nr": "636",
      "raum": "",
      "regel": [
-      "ETH",
-      "GIE"
-     ],
-     "st": "6"
-    },
-    {
-     "fach": "DE",
-     "geaendert": [],
-     "info": "",
-     "lehrer": "MEI",
-     "nr": "2613",
-     "raum": "A159",
-     "regel": [
-      "DE",
-      "MEI"
-     ],
-     "st": "7"
-    },
-    {
-     "fach": "VBR",
-     "geaendert": [],
-     "info": "",
-     "lehrer": "KRAU",
-     "nr": "632",
-     "raum": "N223",
-     "regel": [
-      "VBR",
-      "KRAU"
+      "MA",
+      "WEN"
      ],
      "st": "8"
-    },
-    {
-     "fach": "VBR",
-     "geaendert": [],
-     "info": "",
-     "lehrer": "KRAU",
-     "nr": "632",
-     "raum": "N223",
-     "regel": [
-      "VBR",
-      "KRAU"
-     ],
-     "st": "9"
     }
    ],
-   "zeitstempel": "14.12.2026, 14:09",
-   "zusatz": [
-    "FB SOZ:",
-    "SOZ25: Medienworkshop, EB",
-    "",
-    "FB FOS:",
-    "FOS26L: Exkursion, MÖH",
-    "",
-    "FB BSI:",
-    "VK26, BSPE26: 4./5. Stunde Infoveranstaltung JMD, FER, DAM, entfällt"
-   ]
+   "zeitstempel": "15.12.2026, 13:27",
+   "zusatz": []
   }
  }
 }
