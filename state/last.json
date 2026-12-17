@@ -1,64 +1,64 @@
 {
  "plaene": {
-  "20261216": {
-   "datum": "Mittwoch, 16. Dezember 2026",
+  "20261217": {
+   "datum": "Donnerstag, 17. Dezember 2026",
    "gefunden": true,
    "stunden": [
     {
-     "fach": "MA",
+     "fach": "DE",
      "geaendert": [
       "Fach",
       "Lehrer",
       "Raum"
      ],
-     "info": "verlegt von St.8; DE Herr Meisel gehalten am Mo (14.12.) St.4",
-     "lehrer": "WEN",
-     "nr": "636",
-     "raum": "N230",
+     "info": "statt Mi (16.12.) St.3",
+     "lehrer": "MEI",
+     "nr": "2613",
+     "raum": "A159",
      "regel": [
-      "MA",
-      "WEN"
+      "DE",
+      "MEI"
      ],
      "st": "2"
     },
     {
-     "fach": "VBR",
+     "fach": "FA",
      "geaendert": [
       "Fach",
       "Lehrer",
       "Raum"
      ],
-     "info": "statt Di (15.12.) St.5; DE Herr Meisel verlegt nach Do (17.12.) St.2",
-     "lehrer": "PKR",
-     "nr": "631",
-     "raum": "A233",
+     "info": "statt Fr (18.12.) St.7",
+     "lehrer": "HER",
+     "nr": "630",
+     "raum": "A109",
      "regel": [
-      "VBR",
-      "PKR"
+      "FA",
+      "HER"
      ],
      "st": "3"
     },
     {
-     "fach": "MA",
-     "geaendert": [],
-     "info": "",
-     "lehrer": "MIS",
-     "nr": "637",
-     "raum": "N325",
+     "fach": "EN",
+     "geaendert": [
+      "Fach",
+      "Lehrer",
+      "Raum"
+     ],
+     "info": "statt Mi (16.12.) St.5; MA Frau Mischke gehalten am Mi (16.12.) St.5",
+     "lehrer": "WAL",
+     "nr": "627",
+     "raum": "N330",
      "regel": [
-      "MA",
-      "MIS"
+      "EN",
+      "WAL"
      ],
      "st": "4"
     },
     {
      "fach": "MA",
-     "geaendert": [
-      "Fach",
-      "Lehrer",
-      "Raum"
-     ],
-     "info": "statt Do (17.12.) St.4; EN Frau Walther verlegt nach Do (17.12.) St.4",
+     "geaendert": [],
+     "info": "",
      "lehrer": "MIS",
      "nr": "637",
      "raum": "N325",
@@ -69,49 +69,40 @@
      "st": "5"
     },
     {
-     "fach": "KU",
+     "fach": "RK",
      "geaendert": [],
      "info": "",
-     "lehrer": "NAT",
-     "nr": "640",
-     "raum": "N-132",
+     "lehrer": "BOD",
+     "nr": "638",
+     "raum": "A250",
      "regel": [
-      "KU",
-      "NAT"
+      "RK",
+      "BOD"
      ],
      "st": "6"
     },
     {
-     "fach": "MA",
+     "fach": "RK",
      "geaendert": [],
      "info": "",
-     "lehrer": "WEN",
-     "nr": "636",
-     "raum": "N230",
+     "lehrer": "BOD",
+     "nr": "638",
+     "raum": "A250",
      "regel": [
-      "MA",
-      "WEN"
+      "RK",
+      "BOD"
      ],
      "st": "7"
-    },
-    {
-     "fach": "---",
-     "geaendert": [
-      "Fach"
-     ],
-     "info": "MA Frau Wendisch verlegt nach St.2",
-     "lehrer": "",
-     "nr": "636",
-     "raum": "",
-     "regel": [
-      "MA",
-      "WEN"
-     ],
-     "st": "8"
     }
    ],
-   "zeitstempel": "16.12.2026, 07:16",
-   "zusatz": []
+   "zeitstempel": "17.12.2026, 08:03",
+   "zusatz": [
+    "FB SOZ:",
+    "SOZ25: Erste-Hilfe-Kurs, 7:55 Uhr bis 12:55 Uhr, A050, unterrichtende Fachlehrer übernehmen die Aufsicht",
+    "",
+    "FB BSIII:",
+    "VKE25a/VKE26b: heute Leistungsnachweis in DE, CRS"
+   ]
   }
  }
 }
