@@ -87,6 +87,171 @@
    ],
    "zeitstempel": "18.12.2026, 07:35",
    "zusatz": []
+  },
+  "20261221": {
+   "datum": "Montag, 21. Dezember 2026",
+   "gefunden": true,
+   "stunden": [
+    {
+     "fach": "VBR",
+     "geaendert": [],
+     "info": "",
+     "lehrer": "PKR",
+     "nr": "631",
+     "raum": "A233",
+     "regel": [
+      "VBR",
+      "PKR"
+     ],
+     "st": "2"
+    },
+    {
+     "fach": "VBR",
+     "geaendert": [],
+     "info": "",
+     "lehrer": "PKR",
+     "nr": "631",
+     "raum": "A233",
+     "regel": [
+      "VBR",
+      "PKR"
+     ],
+     "st": "3"
+    },
+    {
+     "fach": "GGK",
+     "geaendert": [],
+     "info": "",
+     "lehrer": "SDR",
+     "nr": "633",
+     "raum": "A141",
+     "regel": [
+      "GGK",
+      "SDR"
+     ],
+     "st": "4"
+    },
+    {
+     "fach": "DE",
+     "geaendert": [
+      "Fach",
+      "Lehrer",
+      "Raum"
+     ],
+     "info": "Theateraufführung, Aula; GGK Herr Schletter, Dr. fällt aus",
+     "lehrer": "BOD MEI WEK",
+     "nr": "",
+     "raum": "",
+     "regel": [
+      "",
+      ""
+     ],
+     "st": "5"
+    },
+    {
+     "fach": "DE",
+     "geaendert": [
+      "Fach",
+      "Lehrer",
+      "Raum"
+     ],
+     "info": "Theateraufführung, Aula; EN Frau Walther fällt aus",
+     "lehrer": "BOD MEI WEK",
+     "nr": "",
+     "raum": "",
+     "regel": [
+      "",
+      ""
+     ],
+     "st": "6"
+    },
+    {
+     "fach": "EN",
+     "geaendert": [
+      "Lehrer"
+     ],
+     "info": "selbst., Aufgaben WAL",
+     "lehrer": "",
+     "nr": "627",
+     "raum": "N330",
+     "regel": [
+      "EN",
+      "WAL"
+     ],
+     "st": "7"
+    },
+    {
+     "fach": "GR.1",
+     "geaendert": [],
+     "info": "",
+     "lehrer": "HOL",
+     "nr": "634",
+     "raum": "A242",
+     "regel": [
+      "INF",
+      "HOL"
+     ],
+     "st": "8"
+    },
+    {
+     "fach": "GR.2",
+     "geaendert": [],
+     "info": "",
+     "lehrer": "HER",
+     "nr": "635",
+     "raum": "A109",
+     "regel": [
+      "INF",
+      "HER"
+     ],
+     "st": "8"
+    },
+    {
+     "fach": "GR.1",
+     "geaendert": [],
+     "info": "",
+     "lehrer": "HOL",
+     "nr": "634",
+     "raum": "A242",
+     "regel": [
+      "INF",
+      "HOL"
+     ],
+     "st": "9"
+    },
+    {
+     "fach": "GR.2",
+     "geaendert": [],
+     "info": "",
+     "lehrer": "HER",
+     "nr": "635",
+     "raum": "A109",
+     "regel": [
+      "INF",
+      "HER"
+     ],
+     "st": "9"
+    }
+   ],
+   "zeitstempel": "18.12.2026, 12:08",
+   "zusatz": [
+    "FB FOS/FB BGY:",
+    "FOS25S/FOS25WFOS26W/FOS26L/BGy26:",
+    "10:50 Uhr bis 12:00 Uhr: Theateraufführung: \"Nathan der Weise\", Aula, Aufsicht: WEK, MEI, BOD, PKR",
+    "BGy25/BGy24:",
+    "13:00 Uhr bis 14:10  Uhr: Theateraufführung: \"Der zerbrochene Krug\", Aula, Aufsicht: MEI",
+    "",
+    "FB SOZ:",
+    "Projekttag für alle Klassen nach Sonderplan",
+    "",
+    "FB BGY:",
+    "BGY25:",
+    "Im Anschluss an die Theateraufführung findet die Infoveranstaltung zur Studienfahrt in der Aula statt",
+    "",
+    "FB BSIII:",
+    "Vorabinfo:",
+    "VKE25b: morgen Praxistag"
+   ]
   }
  }
 }
