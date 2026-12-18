@@ -1,109 +1,5 @@
 {
  "plaene": {
-  "20261217": {
-   "datum": "Donnerstag, 17. Dezember 2026",
-   "gefunden": true,
-   "stunden": [
-    {
-     "fach": "DE",
-     "geaendert": [
-      "Fach",
-      "Lehrer",
-      "Raum"
-     ],
-     "info": "statt Mi (16.12.) St.3",
-     "lehrer": "MEI",
-     "nr": "2613",
-     "raum": "A159",
-     "regel": [
-      "DE",
-      "MEI"
-     ],
-     "st": "2"
-    },
-    {
-     "fach": "FA",
-     "geaendert": [
-      "Fach",
-      "Lehrer",
-      "Raum"
-     ],
-     "info": "statt Fr (18.12.) St.7",
-     "lehrer": "HER",
-     "nr": "630",
-     "raum": "A109",
-     "regel": [
-      "FA",
-      "HER"
-     ],
-     "st": "3"
-    },
-    {
-     "fach": "EN",
-     "geaendert": [
-      "Fach",
-      "Lehrer",
-      "Raum"
-     ],
-     "info": "statt Mi (16.12.) St.5; MA Frau Mischke gehalten am Mi (16.12.) St.5",
-     "lehrer": "WAL",
-     "nr": "627",
-     "raum": "N330",
-     "regel": [
-      "EN",
-      "WAL"
-     ],
-     "st": "4"
-    },
-    {
-     "fach": "MA",
-     "geaendert": [],
-     "info": "",
-     "lehrer": "MIS",
-     "nr": "637",
-     "raum": "N325",
-     "regel": [
-      "MA",
-      "MIS"
-     ],
-     "st": "5"
-    },
-    {
-     "fach": "RK",
-     "geaendert": [],
-     "info": "",
-     "lehrer": "BOD",
-     "nr": "638",
-     "raum": "A250",
-     "regel": [
-      "RK",
-      "BOD"
-     ],
-     "st": "6"
-    },
-    {
-     "fach": "RK",
-     "geaendert": [],
-     "info": "",
-     "lehrer": "BOD",
-     "nr": "638",
-     "raum": "A250",
-     "regel": [
-      "RK",
-      "BOD"
-     ],
-     "st": "7"
-    }
-   ],
-   "zeitstempel": "17.12.2026, 08:03",
-   "zusatz": [
-    "FB SOZ:",
-    "SOZ25: Erste-Hilfe-Kurs, 7:55 Uhr bis 12:55 Uhr, A050, unterrichtende Fachlehrer übernehmen die Aufsicht",
-    "",
-    "FB BSIII:",
-    "VKE25a/VKE26b: heute Leistungsnachweis in DE, CRS"
-   ]
-  },
   "20261218": {
    "datum": "Freitag, 18. Dezember 2026",
    "gefunden": true,
@@ -189,7 +85,7 @@
      "st": "7"
     }
    ],
-   "zeitstempel": "17.12.2026, 14:51",
+   "zeitstempel": "18.12.2026, 07:35",
    "zusatz": []
   }
  }
