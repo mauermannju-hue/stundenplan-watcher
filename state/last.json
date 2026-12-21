@@ -1,93 +1,5 @@
 {
  "plaene": {
-  "20261218": {
-   "datum": "Freitag, 18. Dezember 2026",
-   "gefunden": true,
-   "stunden": [
-    {
-     "fach": "BIO",
-     "geaendert": [],
-     "info": "",
-     "lehrer": "SDR",
-     "nr": "625",
-     "raum": "A141",
-     "regel": [
-      "BIO",
-      "SDR"
-     ],
-     "st": "2"
-    },
-    {
-     "fach": "BIO",
-     "geaendert": [],
-     "info": "",
-     "lehrer": "SDR",
-     "nr": "625",
-     "raum": "A141",
-     "regel": [
-      "BIO",
-      "SDR"
-     ],
-     "st": "3"
-    },
-    {
-     "fach": "DE",
-     "geaendert": [],
-     "info": "",
-     "lehrer": "MEI",
-     "nr": "2613",
-     "raum": "A159",
-     "regel": [
-      "DE",
-      "MEI"
-     ],
-     "st": "4"
-    },
-    {
-     "fach": "EN",
-     "geaendert": [],
-     "info": "",
-     "lehrer": "WAL",
-     "nr": "627",
-     "raum": "N330",
-     "regel": [
-      "EN",
-      "WAL"
-     ],
-     "st": "5"
-    },
-    {
-     "fach": "VBR",
-     "geaendert": [],
-     "info": "",
-     "lehrer": "KRAU",
-     "nr": "632",
-     "raum": "N223",
-     "regel": [
-      "VBR",
-      "KRAU"
-     ],
-     "st": "6"
-    },
-    {
-     "fach": "---",
-     "geaendert": [
-      "Fach"
-     ],
-     "info": "FA Herr Herzog gehalten am Do (17.12.) St.3",
-     "lehrer": "",
-     "nr": "630",
-     "raum": "",
-     "regel": [
-      "FA",
-      "HER"
-     ],
-     "st": "7"
-    }
-   ],
-   "zeitstempel": "18.12.2026, 07:35",
-   "zusatz": []
-  },
   "20261221": {
    "datum": "Montag, 21. Dezember 2026",
    "gefunden": true,
@@ -233,13 +145,16 @@
      "st": "9"
     }
    ],
-   "zeitstempel": "18.12.2026, 12:08",
+   "zeitstempel": "21.12.2026, 08:22",
    "zusatz": [
     "FB FOS/FB BGY:",
     "FOS25S/FOS25WFOS26W/FOS26L/BGy26:",
     "10:50 Uhr bis 12:00 Uhr: Theateraufführung: \"Nathan der Weise\", Aula, Aufsicht: WEK, MEI, BOD, PKR",
     "BGy25/BGy24:",
     "13:00 Uhr bis 14:10  Uhr: Theateraufführung: \"Der zerbrochene Krug\", Aula, Aufsicht: MEI",
+    "Im Anschluss daran:",
+    "BGy25: Infoveranstaltung Studienfahrt, MEI",
+    "",
     "",
     "FB SOZ:",
     "Projekttag für alle Klassen nach Sonderplan",
